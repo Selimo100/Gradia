@@ -8,12 +8,12 @@
 [context.deploy-preview.environment]
   NODE_VERSION = "24"
 
-# If an approved reachable reverse proxy is used, insert its /api/* rewrite
-# here ahead of the fallback. For direct API requests, set VITE_API_BASE_URL.
+# Keep API calls and session cookies on the Netlify site origin.
 [[redirects]]
   from = "/api/*"
-  to = "/api-unavailable.json"
-  status = 404
+  to = "https://gradia.sunrise-avengers.ch/api/:splat"
+  status = 200
+  force = true
 
 [[redirects]]
   from = "/*"

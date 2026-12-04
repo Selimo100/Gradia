@@ -32,7 +32,6 @@ export const subjectIcons: Record<SubjectIcon, string> = {
   BOOK: 'Buch', CALCULATOR: 'Rechner', CODE: 'Code', LANGUAGE: 'Sprache', FLASK: 'Labor', GLOBE: 'Globus', PALETTE: 'Palette',
 }
 export const problems: Record<string, string> = {
-  api_unavailable: 'Der Gradia-Dienst ist über diese Adresse nicht verfügbar.',
   network: 'Verbindung fehlgeschlagen. Prüfe deine Internetverbindung und versuche es erneut.',
   session_required: 'Deine Sitzung ist abgelaufen. Melde dich erneut an.',
   invalid_credentials: 'Die Anmeldedaten stimmen nicht. Prüfe deine Eingaben.',
